@@ -2,9 +2,13 @@
 
 session_start();
 
-$albums = $_SESSION['albums'] ?? [];
+$albums = [];
 
-if ($albums != []) {
+if (isset($_SESSION['albums'])) {
+    $albums = $_SESSION['albums'];
+}
+
+if ($albums == []) {
     header('Location: ./server.php');
 }
 
@@ -26,34 +30,59 @@ if ($albums != []) {
 </head>
 
 <body>
-    <div class="container"></div>
+    <div class="container">
 
-    <div class="row row-cols-3 justify-content-between">
-        <?php
+        <div class="d-flex justify-content-center">
+            <form action="./server.php" method="POST">
+                <div class="mb-3">
+                    <label for="album" class="form-label">Album name</label>
+                    <input type="text" class="form-control" id="album" name="album" placeholder="Album name">
+                </div>
+                <div class="mb-3">
+                    <label for="artist" class="form-label">Artist</label>
+                    <input type="text" class="form-control" id="artist" name="artist" placeholder="Artist name">
+                </div>
+                <div class="mb-3">
+                    <label for="cover" class="form-label">Cover URL</label>
+                    <input type="text" class="form-control" id="cover" name="cover" placeholder="Cover URL">
+                </div>
+                <div class="mb-3">
+                    <label for="year" class="form-label">Year</label>
+                    <input type="number" class="form-control" id="year" name="year" placeholder="Year" min="1960" max="2026">
+                </div>
+                <div class="mb-3">
+                    <label for="genre" class="form-label">Genre</label>
+                    <input type="text" class="form-control" id="genre" name="genre" placeholder="Genre">
+                </div>
+                <button class="btn btn-primary" type="submit">Aggiungi album</button>
+            </form>
+        </div>
 
-        // var_dump($albums);
+        <div class="row row-cols-3 justify-content-between">
+            <?php
 
-        foreach ($albums as $album) {
+            // var_dump($albums);
 
-            echo "<div class='col my-3'>
+            foreach ($albums as $album) {
+
+                echo "<div class='col my-3'>
                     <div class='card flex-column'>
                         <div class='card-img-top'>
-                            <img src='" . $album['cover'] . "' alt=''>
+                            <img src='" . $album['cover'] . "' alt='album cover'>
                         </div> ";
-            echo "<div class='card-body d-flex flex-column align-items-center'>
-                            <h4>" .
-                $album['title'] .
-                "</h4>
+                echo        "<div class='card-body d-flex flex-column align-items-center'>
+                            <h4>" . $album['title'] . "</h4>
                             <span class='d-block'>" . $album['artist'] . "</span>
                             <span class='d-block'>" . $album['genre'] . "</span>
                             <span class='d-block'>" . $album['year'] . "</span>
-                            </div>
+                        </div>
                     </div>
                 </div>";
-        }
+            }
 
-        ?>
+            ?>
 
+        </div>
     </div>
 
 
