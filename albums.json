@@ -1,0 +1,44 @@
+[
+    {
+        "title": "Future Nostalgia",
+        "artist": "Dua Lipa",
+        "cover": "https://upload.wikimedia.org/wikipedia/en/f/f5/Dua_Lipa_-_Future_Nostalgia_%28Official_Album_Cover%29.png",
+        "year": 2020,
+        "genre": "Pop"
+    },
+    {
+        "title": "Abbey Road",
+        "artist": "The Beatles",
+        "cover": "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Beatles_Abbey_Road_album_cover.jpg",
+        "year": 1969,
+        "genre": "Rock"
+    },
+    {
+        "title": "Kind of Blue",
+        "artist": "Miles Davis",
+        "cover": "https://cdn-p.smehost.net/sites/c5d2b1a28fd246bfafed3b8dbafc1352/wp-content/uploads/2021/05/cover-45.jpg",
+        "year": 1959,
+        "genre": "Jazz"
+    },
+    {
+        "title": "To Pimp a Butterfly",
+        "artist": "Kendrick Lamar",
+        "cover": "https://upload.wikimedia.org/wikipedia/en/f/f6/Kendrick_Lamar_-_To_Pimp_a_Butterfly.png",
+        "year": 2015,
+        "genre": "Hip Hop"
+    },
+    {
+        "title": "Rumours",
+        "artist": "Fleetwood Mac",
+        "cover": "https://upload.wikimedia.org/wikipedia/en/f/fb/FMacRumours.PNG",
+        "year": 1977,
+        "genre": "Rock"
+    },
+    {
+        "title": "Blue",
+        "artist": "Joni Mitchell",
+        "cover": "https://upload.wikimedia.org/wikipedia/en/e/e1/Bluealbumcover.jpg",
+        "year": 1971,
+        "genre": "Folk"
+    }
+]
